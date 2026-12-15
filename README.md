@@ -44,15 +44,15 @@ An interactive Excel dashboard built on 5,000 e-commerce orders. The raw data wa
 - **Slicers:** Year, Month, Region, Category
 
 ## Tools and skills
-Excel
-Power Query
-PivotTables
-PivotCharts
-Slicers
-Calculated Fields
-KPI design
-data cleaning
-dashboard design
+- **Excel**
+- **Power Query**
+- **PivotTables**
+- **PivotCharts**
+- **Slicers**
+- **Calculated Fields**
+- **KPI design**
+- **data cleaning**
+- **dashboard design**
 
 
 ## Author
